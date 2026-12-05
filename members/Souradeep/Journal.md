@@ -72,4 +72,11 @@
 - Worked on learning control and privacy with modules, referencing to modules and calling them using path.
 - Developed a program to understand these concepts in detail
 
+# Example
+## 2026-12-05
+- Learned about packages, crates and modules
+- Worked on bringing paths into the scope with the help of 'use' keyword
+- Worked on separating modules into different files and use them within another module thereby strenghtening concept of reusability.
+- Developed a program to understand these concepts in detail
+
 
