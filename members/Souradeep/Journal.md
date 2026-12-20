@@ -79,4 +79,11 @@
 - Worked on separating modules into different files and use them within another module thereby strenghtening concept of reusability.
 - Developed a program to understand these concepts in detail
 
+# Example
+## 2026-12-19
+- Learned about collections and vectors
+- Worked on storing values in a vector.
+- Worked on accessing values, iteration of vector to understand the concept in detail.
+- Developed a program to practically execute it to verify result.
+
 
