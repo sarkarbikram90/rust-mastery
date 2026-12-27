@@ -85,5 +85,6 @@
 - Worked on storing values in a vector.
 - Worked on accessing values, iteration of vector to understand the concept in detail.
 - Developed a program to practically execute it to verify result.
+- Worked on adding, updating existing value in hashmap and counting frequency of values.
 
 
