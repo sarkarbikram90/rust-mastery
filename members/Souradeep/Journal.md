@@ -87,4 +87,10 @@
 - Developed a program to practically execute it to verify result.
 - Worked on adding, updating existing value in hashmap and counting frequency of values.
 
+# Example
+## 2026-12-27
+- Learned about error handling mechanisms in Rust.
+- Started learning on unrecoverable errors using 'panic!' mode and how to implment it in the scropt.
+- Worked on recoverable errors using 'Result' enum to catch status using <T,E>.
+
 
